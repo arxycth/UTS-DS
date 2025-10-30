@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Form Mahasiswa</title>
+</head>
+<body>
+  <h1>Form Mahasiswa</h1>
+  <form th:action="@{/students/save}" th:object="${student}" method="post">
+    <input type="hidden" th:field="*{id}" />
+    Nama: <input type="text" th:field="*{name}" /><br>
+    Jurusan: <input type="text" th:field="*{major}" /><br>
+    <button type="submit">Simpan</button>
+  </form>
+  <a href="/students/">Kembali</a>
+</body>
+</html>
